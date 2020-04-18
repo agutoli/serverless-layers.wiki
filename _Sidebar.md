@@ -1,5 +1,5 @@
 * [Home](Home)
- * Test 1
- * Test 2
+  - [Test1](Test1)
+  - [Test2](Test2)
 * [Installing](Installing)
 * [Settings](Settings)
