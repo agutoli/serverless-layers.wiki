@@ -17,4 +17,4 @@ serverless plugin install --name serverless-layers
 ```
 ___
 
-<div align="right"><a href="Home">Home</a></div>
+
