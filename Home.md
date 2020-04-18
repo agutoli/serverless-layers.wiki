@@ -5,20 +5,8 @@ Welcome to the serverless-layers wiki!
 
 ### Installing
 
-```yml
-foo:
-  bar
-foo:
-  bar
-foo:
-  bar
-foo:
-  bar
+```bash
+npm install
 ```
 
 ### Settings
-
-```yml
-foo:
-  bar
-```
