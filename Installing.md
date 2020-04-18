@@ -1,4 +1,3 @@
-# Example text {style=text-align:center}
 
 ```bash
 npm install -D serverless-layers
@@ -18,4 +17,4 @@ serverless plugin install --name serverless-layers
 ```
 ___
 
-<div align="right"><a href="Home">Home</a> <span></div>
+<div align="right"><a href="Home">Home</a></div>
