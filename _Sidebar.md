@@ -2,5 +2,5 @@
 * [Installing](Installing)
 * [Settings](Settings)
   * [Minimal](Settings#Minimal)
-  * [With options](Settings#With-options)
+  * [Options](Settings#Options)
   * [Multiple Layers](Settings#Multiple-Layers)
