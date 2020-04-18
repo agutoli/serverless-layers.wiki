@@ -3,3 +3,4 @@
 * [Settings](Settings)
   * [Minimal](Settings#Minimal)
   * [With options](Settings#With-options)
+  * [Multiple Layers](Settings#Multiple-Layers)
