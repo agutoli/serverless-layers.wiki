@@ -1,8 +1,3 @@
-Welcome to the serverless-layers wiki!
-
-* [Installing](Installing)
-* [Settings](#Settings)
-
 ### Installing
 
 ```bash
