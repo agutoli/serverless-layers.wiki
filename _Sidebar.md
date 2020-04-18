@@ -2,3 +2,4 @@
 * [Installing](Installing)
 * [Settings](Settings)
   * [Minimal](Settings#Minimal)
+  * [With options](Settings#With-options)
