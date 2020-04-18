@@ -1,3 +1,5 @@
+(WIP document)
+
 This library is an abstraction to setup AWS layers on [ServerlessJS](https://serverless.com/) framework. 
 
 ## Why use it?
