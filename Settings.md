@@ -19,8 +19,8 @@ plugins:
 
 custom:
   serverless-layers:
-    - common:
-        dependenciesPath: ./package.json
+    common:
+      dependenciesPath: ./package.json
 
 functions:
   hello:
