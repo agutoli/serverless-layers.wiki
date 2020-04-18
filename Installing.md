@@ -1,4 +1,3 @@
-# Installing
 
 ```bash
 npm install -D serverless-layers
