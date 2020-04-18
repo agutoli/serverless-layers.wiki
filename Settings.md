@@ -11,7 +11,7 @@ functions:
 ```
 
 ### With options
-You can specify options for serverless-layers.
+It's possible to specify options.
 
 ```yml
 plugins:
