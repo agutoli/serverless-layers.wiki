@@ -1,4 +1,4 @@
 * [Home](Home)
 * [Installing](Installing)
 * [Settings](Settings)
-  * [Basic](Settings#Basic)
+  * [Basic way](Settings#Basic-way)
