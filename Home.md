@@ -1,6 +1,6 @@
 Welcome to the serverless-layers wiki!
 
-* [Installing](#installing)
+* [Installing](Installing)
 * [Settings](#Settings)
 
 ### Installing
